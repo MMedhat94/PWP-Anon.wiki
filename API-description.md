@@ -60,7 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *The API will provide an interface to monitor sensor data collected by BMP280 sensor which is connected to the raspberry pi server. 
+The server will be monitoring the sensor data and storing it according to their timestamp. The API will enable the client(s) to retrieve temperature and pressure data readings in real-time when requested, or request the data of a specific timestamp
+
+The client(s) can also add a label (POST/PUT) to a data related to a specific timestamp, and also retrieve the data later using that label
+The API can be a part of a bigger IOT smart home system where the home owner owns different stations(raspberry pi) at multiple locations and he/she can access the data of the sensors at anytime.
+The user can also choose to keep fetching the data 24/7 and have some sort of a web dashboard to visualize the sensor data.
+*
 
 ---
 
@@ -89,7 +95,27 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: *
+The raspberry pi device attributes:
+-device_id
+-location
+
+Sensor readings attributes:
+-sensor_id(temperature or pressure for example)
+-temperature
+-pressure
+-device_id
+-timestamp
+-label
+
+Relations to one another:
+-The raspberry pi collects data from the sensor when requested by the user.
+-The user can access multiple devices at anytime
+-Sensor readings have an id, value, and timestamp
+![download](https://github.com/user-attachments/assets/c4034ac4-4d11-498f-860a-8cfb80448003)
+
+
+*
 
 ---
 
@@ -107,7 +133,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *
+The client can be a mobile app or a home based server for collecting sensor data continuously to display it on some sort of a dashboard.
+The service can be a system that is subscribed to the API to fetch the data sensor and trigger notifications when a certain condition is met.
+*
 
 
 
@@ -129,7 +158,12 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: *
+A similar API is "Thingspeak", which is a REST IOT platform that stores and visualizes sensor data. It has GET and POST requests for sensor data and allows setting alerts within certain conditions.
+It also provides real-time data analysis.
+
+
+*
 
 ---
 
