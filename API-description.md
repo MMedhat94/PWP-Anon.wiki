@@ -179,7 +179,7 @@ It also provides real-time data analysis.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing the wiki|Mohamed Moursy|8 hours| 
 |||| 
 |||| 
 |||| 
